@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinamik Arka Plan Degistirici</title>
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            text-align: center;
+            background-color: lightgoldenrodyellow;
+            transition: background-color 0.5s ease;
+            padding: 50px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #333;
+        }
+
+        p {
+            color: #555;
+            font-size: 1.2rem;
+        }
+
+        .color-circle {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: inline-block;
+            margin: 15px;
+            cursor: pointer;
+            border: 2px solid #ddd;
+            transition: transform 0.3s ease;
+        }
+
+        .color-circle:hover {
+            transform: scale(1.1);
+        }
+
+        #gray {
+            background-color: gray;
+        }
+
+        #red {
+            background-color: red;
+        }
+
+        #blue {
+            background-color: royalblue;
+        }
+
+        #yellow {
+            background-color: gold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Dinamik Arka Plan Degistirici</h1>
+    <div class="color-circle" id="gray" onclick="changeBackgroundColor('gray')"></div>
+    <div class="color-circle" id="red" onclick="changeBackgroundColor('red')"></div>
+    <div class="color-circle" id="blue" onclick="changeBackgroundColor('blue')"></div>
+    <div class="color-circle" id="yellow" onclick="changeBackgroundColor('yellow')"></div>
+    <script>
+        function changeBackgroundColor(color) {
+            document.body.style.backgroundColor = color;
+            console.log(`sayfa arka plani ${color} olarak degistirildi`);
+        }
+    </script>
+</body>
+
+</html>
